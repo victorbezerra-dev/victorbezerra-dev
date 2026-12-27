@@ -4,7 +4,7 @@
 
 Meu outro github: https://github.com/joaovictor78
 
-Sou  desenvolvedor de software há 5 anos, apaixonado por tecnologia e inovação. Tenho experiência em desenvolvimento nativo e multiplataforma, utilizando Kotlin e Flutter, para aplicações móveis e wearables. 
+Sou  desenvolvedor de software há 7 anos, apaixonado por tecnologia e inovação. Tenho experiência em desenvolvimento nativo e multiplataforma, utilizando Kotlin e Flutter, para aplicações móveis e wearables. 
 
 Atualmente, trabalho no Sidia Instituto de Ciência e Tecnologia, onde utilizo as tecnologias mencionadas para criar soluções criativas e de qualidade para a Samsung. Antes disso, atuei como desenvolvedor de aplicativos pleno na Cultivate Your Talents/Mentorius uma startup EdTech que promove o aprendizado colaborativo e gamificado entre os alunos. Nesse projeto, contribuí com o desenvolvimento e a prototipação do aplicativo, bem como com ideias e layouts para melhorar a experiência dos usuários. Além disso, tenho formação técnica em informática pelo IFRO e estou cursando bacharelado em mecatrônica, robótica e automação pelo mesmo instituto, o que me permite ampliar meus conhecimentos e habilidades em diferentes áreas. 
 
